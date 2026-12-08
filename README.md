@@ -22,7 +22,7 @@
 
 | Project | Area | What I did |
 |---|---|---|
-| [**varyant-analizi-na12878**](https://github.com/A-atakan0/varyant-analizi-na12878) | Variant calling | GIAB NA12878 exome → FastQC, BWA-MEM, GATK4 HaplotypeCaller, bcftools; ClinVar annotation of BRCA1/BRCA2/EGFR variants (99.85% mapping rate) |
+| [**varyant-analizi-na12878**](https://github.com/A-atakan0/varyant-analizi-na12878) | Variant calling | GIAB NA12878 exome → FastQC, BWA-MEM, GATK4 HaplotypeCaller, bcftools; ClinVar annotation of BRCA1/BRCA2/EGFR variants (99.85% mapping rate); reproducible Snakemake workflow with conda environment and synthetic test set |
 | [**rnaseq-meme-kanseri-analizi**](https://github.com/A-atakan0/rnaseq-meme-kanseri-analizi) | Transcriptomics | Breast cancer tumour vs. normal RNA-seq (PRJNA432903): HISAT2 → featureCounts → PyDESeq2 → GO enrichment; independently reproduces the original study's lymphocyte-activation finding |
 | [**mikrobiyom-analizi-uc**](https://github.com/A-atakan0/mikrobiyom-analizi-uc) | Microbiome | Full-length Nanopore 16S rRNA from ulcerative colitis patients: NanoPlot, Chopper, Emu species-level profiling, Shannon diversity |
 | [**egfr-kinaz-yapi-tahmini**](https://github.com/A-atakan0/egfr-kinaz-yapi-tahmini) | Structural bioinformatics | EGFR kinase domain predicted with ColabFold/AlphaFold2 (pLDDT 91.1), validated with InterProScan, visualised in PyMOL |
@@ -44,6 +44,7 @@
 - **Microbiome & phylogenetics:** Emu, NanoPlot, Chopper, QIIME2, MAFFT, IQ-TREE
 - **Protein structure:** ColabFold (AlphaFold2), PyMOL, InterProScan
 - **Databases:** NCBI (GenBank, SRA, Entrez), BLAST, UniProt, ClinVar, STRING
+- **Workflow & reproducibility:** Snakemake, conda environments, Git/GitHub
 
 ### 🔬 Lab Background
 
